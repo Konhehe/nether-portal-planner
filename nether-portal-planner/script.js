@@ -93,7 +93,6 @@ let tips = [
     "Y stays the same in both Dimensions.",
     "I miss technoblade :(",
     "Terrain and nearby portals can affect where your portal appears.",
-    "pls give me free chatgpt.",
     "The music isn't copyrighted by the way..."
 
 ];
@@ -108,7 +107,7 @@ function showTip() {
     element.textContent = "";
     clearInterval(letterTimer);
 
-    letterTimer = setInterval(function() {
+    letterTimer = setInterval(function() { 
         element.textContent += text[letter];
         letter++;
         if (letter >= text.length) {
