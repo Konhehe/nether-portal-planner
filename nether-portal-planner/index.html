@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1><img src="portal.gif" alt="Nether Portal"> Nether Portal Planner</h1>
+<div class="calculator">
+    <div class="panels">
+    <section>
+        <h2>
+        <img src="grass-block.png" class="block">
+        Overworld coordinates
+    </h2>
+    <div class="fields">
+    <label>X <input type="number" id="x" oninput="source = 'overworld'"></label> 
+    <label>Y <input type="number" id="y" oninput="source = 'overworld'"></label>
+    <label>Z <input type="number" id="z" oninput="source = 'overworld'"></label>
+    </div>
+ </section>
+ <img src="arrow.png" class="arrow" alt="Both directions">
+ <section>
+    <h2>
+        <img src="nether-block.png" class="block">
+        Nether coordinates
+    </h2>
+    <div class="fields">
+<label>X <input type="number" id="nx" oninput="source = 'nether'"></label>
+<label>Y <input type="number" id="ny" oninput="source = 'nether'"></label>
+<label>Z <input type="number" id="nz" oninput="source = 'nether'"></label>
+    </div>
+ </section>
+ </div>
+
+ 
+ <button onclick="convert()">
+    <img src="calculate-button.png" alt="Calculate">
+</button>
+
+<button class="clear-button" onclick="clearCoordinates()">                                                                                                                      
+    <img src="clear-button.png" alt="Clear">
+</button>
+</div>
+<div class="quick-info">
+    <h3>Quick Info</h3>
+    <p id="quick-text"></p>
+</div>                                                                          
+
+
+<script src="script.js"></script>
+
+</body>
+</html>

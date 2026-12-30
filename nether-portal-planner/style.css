@@ -1,0 +1,142 @@
+body {
+  background-color: #15121d;
+  background-image: url("background.png");
+  background-size: cover;
+  background-position: center;
+  color: white;
+  font-family: Arial;
+  margin: 0;
+background-repeat: no-repeat;
+background-attachment: fixed;
+min-height: 100vh;
+
+}
+h1 {
+    background-color: #1a1722;
+    color: white;
+    font-size: 24px;
+    padding: 18px 24px;
+    margin: 0;
+    border-bottom: 1px solid  #665476;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+h1 img {
+    width: 32px;
+}
+.calculator {
+    max-width: 1000px;
+    background-color: #211c2b;
+    border: 1px solid #665476;
+    margin: 80px auto 24px;
+    padding: 24px;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px #00000066;
+    position: relative;
+}
+.panels{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.arrow{
+    width: 120px;
+    height: auto;
+}
+.block {
+    width: 40px;
+    vertical-align: middle;
+}
+.fields label {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+input {
+    width: 65px;
+    padding: 10px;
+    background-color: #15121d;
+    color: white;
+    border: 1px solid #665476;
+    border-radius:6px;
+
+}
+button{
+    display: block;
+    margin: 20px auto 0;
+    padding: 12px 50px;
+    background-color:  #7940be;
+    color: white;
+
+    border: 1px solid  #a48ac2;
+    border-radius:8px;
+    font-size: 18px;
+    cursor: pointer;
+
+    
+}
+.fields {
+    display: flex;
+    gap: 10px;
+}
+.panels h2 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 20px;
+}
+select {
+    display: block;
+    margin: 20px auto 0;
+    padding: 8px;
+    background-color: #15121d;
+    color: white;
+    border: 1px solid #665476;
+    border-radius: 6px;
+}
+.quick-info { 
+    max-width: 700px;
+    margin: 20px auto;
+    padding: 18px;
+    background-color: #211c2b;
+    border: 1px solid #665476;
+    border-radius: 8px;
+
+}
+.quick-info h3 {
+color: #d9b8ff;
+margin: 0;
+}
+button, button:hover {
+    background: transparent;
+    border: 0;
+    padding: 0;
+
+}
+button img {
+    width: 280px;
+    max-width: 100%;
+    display: block;
+}
+button:hover img {
+    filter: brightness(1.15);
+}
+
+.clear-button {
+    position: absolute;
+    right: 12px;
+    bottom: 12px;
+    margin:0;
+}
+
+.clear-button img {
+    width: 160px;
+}
+
+.quick-info p{
+    min-height: 3em;
+}
